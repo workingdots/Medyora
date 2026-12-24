@@ -1,0 +1,382 @@
+[
+  {
+    "slug": "general-medicine",
+    "name": "General Medicine",
+    "category": "medical_surgical",
+    "tagline": "The first consultation for adult health",
+    "description": "General Medicine is the entry point for most adult health concerns, covering diagnosis, treatment and long-term management of common and complex medical conditions. Physicians also coordinate referrals when a super-specialist opinion is needed.",
+    "conditions": ["Fever and infections", "Diabetes and hypertension", "Respiratory and gastric complaints", "Fatigue and unexplained symptoms", "Chronic multi-system conditions"],
+    "services": ["Outpatient consultation", "Diagnostic evaluation and review", "Chronic disease management", "Pre-operative medical clearance", "Specialist referral coordination"],
+    "sort_order": 1
+  },
+  {
+    "slug": "general-surgery",
+    "name": "General Surgery",
+    "category": "medical_surgical",
+    "tagline": "Surgical care for everyday and complex conditions",
+    "description": "General Surgery covers elective and emergency surgical conditions of the abdomen, thyroid, breast and soft tissues. Procedures may be performed as open or minimally invasive surgery, depending on the clinical assessment.",
+    "conditions": ["Gallstones and biliary disease", "Hernias", "Appendicitis", "Thyroid and breast lumps", "Piles, fissures and abscesses"],
+    "services": ["Laparoscopic and open surgery", "Pre-surgical assessment", "Day-care procedures", "Post-operative review", "Emergency surgical care"],
+    "sort_order": 2
+  },
+  {
+    "slug": "obstetrics-and-gynaecology",
+    "name": "Obstetrics and Gynaecology",
+    "category": "medical_surgical",
+    "tagline": "Care across every stage of women's health",
+    "description": "The department provides maternity care and treatment for gynaecological conditions, from routine antenatal checks to surgical management. Fetal medicine evaluations are also coordinated through the department where available.",
+    "conditions": ["Pregnancy and antenatal care", "High-risk pregnancy", "Fibroids, cysts and polyps", "Menstrual and hormonal disorders", "Infertility evaluation"],
+    "services": ["Antenatal and postnatal care", "Gynaecological surgery", "Laparoscopic gynaecology", "Fetal assessment", "Fertility counselling and referral"],
+    "sort_order": 3
+  },
+  {
+    "slug": "orthopaedics",
+    "name": "Orthopaedics",
+    "category": "medical_surgical",
+    "tagline": "Restoring movement, strength and mobility",
+    "description": "Orthopaedics manages bone, joint and soft-tissue conditions, including joint replacement, sports injuries and spine problems. Treatment plans combine surgical and non-surgical approaches with rehabilitation.",
+    "conditions": ["Knee and hip arthritis", "Sports and ligament injuries", "Fractures and trauma", "Back and spine conditions", "Shoulder and foot disorders"],
+    "services": ["Joint replacement", "Arthroscopy and sports surgery", "Fracture fixation", "Spine assessment", "Rehabilitation referral"],
+    "sort_order": 4
+  },
+  {
+    "slug": "paediatrics",
+    "name": "Paediatrics",
+    "category": "medical_surgical",
+    "tagline": "Gentle, attentive care for children",
+    "description": "Paediatrics looks after the health of newborns, children and adolescents, covering growth, development, vaccination and childhood illness. Complex paediatric problems are referred to the appropriate paediatric super-specialty.",
+    "conditions": ["Newborn and infant care", "Childhood fevers and infections", "Growth and development concerns", "Asthma and allergies", "Vaccination schedules"],
+    "services": ["Paediatric consultation", "Newborn assessment", "Immunisation guidance", "Growth monitoring", "Paediatric referral coordination"],
+    "sort_order": 5
+  },
+  {
+    "slug": "emergency-medicine",
+    "name": "Emergency Medicine",
+    "category": "medical_surgical",
+    "tagline": "Immediate attention when every minute matters",
+    "description": "Emergency Medicine receives and stabilises patients with acute injuries and sudden illness. International patients with urgent concerns should contact MEDYORA first so that arrival and admission can be coordinated with the hospital.",
+    "conditions": ["Accidents and trauma", "Chest pain and breathlessness", "Sudden weakness or stroke symptoms", "Poisoning and acute illness", "Severe infections"],
+    "services": ["Emergency assessment and stabilisation", "Trauma care coordination", "Urgent admission coordination", "Emergency referral", "Follow-up handover"],
+    "sort_order": 6
+  },
+  {
+    "slug": "ent",
+    "name": "ENT",
+    "category": "medical_surgical",
+    "tagline": "Ear, nose, throat and sinus care",
+    "description": "ENT treats conditions of the ear, nose, throat, head and neck, from hearing impairment and sinus disease to voice and sleep-related disorders. Both medical and surgical options are offered after examination.",
+    "conditions": ["Hearing loss and ear discharge", "Sinusitis and nasal obstruction", "Tonsils and throat infections", "Vertigo and balance disorders", "Snoring and sleep-disordered breathing"],
+    "services": ["ENT consultation", "Endoscopic sinus procedures", "Tonsil and adenoid surgery", "Micro-ear surgery", "Voice and swallowing assessment"],
+    "sort_order": 7
+  },
+  {
+    "slug": "ophthalmology",
+    "name": "Ophthalmology",
+    "category": "medical_surgical",
+    "tagline": "Protecting sight with precise eye care",
+    "description": "Ophthalmology covers routine eye examination, medical retinal care and eye surgery including cataract and refractive procedures. Patients are advised on the most appropriate approach after a full ophthalmic assessment.",
+    "conditions": ["Cataract", "Glaucoma", "Refractive errors", "Diabetic eye disease", "Retinal disorders"],
+    "services": ["Eye examination", "Cataract surgery", "Retinal evaluation", "Glaucoma management", "Paediatric eye assessment"],
+    "sort_order": 8
+  },
+  {
+    "slug": "psychiatry",
+    "name": "Psychiatry",
+    "category": "medical_surgical",
+    "tagline": "Compassionate mental health support",
+    "description": "Psychiatry offers assessment and treatment for emotional, behavioural and sleep-related concerns. Care is confidential and may combine counselling, medication review and liaison with psychology services.",
+    "conditions": ["Anxiety and stress disorders", "Depression and mood disorders", "Sleep disturbances", "Addiction and de-addiction support", "Child and adolescent mental health"],
+    "services": ["Psychiatric consultation", "Medication review", "Follow-up consultations", "De-addiction care", "Counselling referral"],
+    "sort_order": 9
+  },
+  {
+    "slug": "anaesthesiology",
+    "name": "Anaesthesiology",
+    "category": "medical_surgical",
+    "tagline": "Safety and comfort through surgery and critical care",
+    "description": "Anaesthesiology supports every surgical specialty with pre-operative assessment, anaesthesia and post-operative pain control. The team also runs critical care and pain medicine services.",
+    "conditions": ["Pre-operative risk assessment", "Post-operative pain", "Chronic pain", "Critical illness requiring intensive care", "Sedation for procedures"],
+    "services": ["Pre-anaesthetic assessment", "Perioperative monitoring", "Intensive care support", "Pain management", "Sedation for diagnostic procedures"],
+    "sort_order": 10
+  },
+  {
+    "slug": "radiodiagnosis-and-imaging",
+    "name": "Radiodiagnosis and Imaging",
+    "category": "medical_surgical",
+    "tagline": "Clear imaging for confident decisions",
+    "description": "The imaging department supports diagnosis across every specialty with X-ray, ultrasound, CT and MRI studies. Reports are reviewed with the treating consultant as part of the treatment plan.",
+    "conditions": ["Trauma and bone assessment", "Neurological imaging", "Chest and abdominal evaluation", "Vascular and Doppler studies", "Cancer staging and follow-up"],
+    "services": ["X-ray", "Ultrasound", "CT imaging", "MRI imaging", "Interventional radiology coordination"],
+    "sort_order": 11
+  },
+  {
+    "slug": "respiratory-medicine",
+    "name": "Respiratory Medicine",
+    "category": "medical_surgical",
+    "tagline": "Breathing well, sleeping better",
+    "description": "Respiratory Medicine manages lung and airway disease, from asthma and COPD to sleep-related breathing disorders. Evaluation includes lung function testing and bronchoscopy where indicated.",
+    "conditions": ["Asthma and allergic airway disease", "COPD", "Pneumonia and recurrent chest infection", "Sleep apnoea", "Interstitial lung disease"],
+    "services": ["Pulmonary function testing", "Bronchoscopy", "Sleep studies", "Chest clinic follow-up", "Allergy evaluation"],
+    "sort_order": 12
+  },
+  {
+    "slug": "dermatology",
+    "name": "Dermatology / Skin and STD",
+    "category": "medical_surgical",
+    "tagline": "Healthy skin, hair and nails",
+    "description": "Dermatology treats skin, hair, nail and sexually transmitted conditions across all age groups. Management includes medical therapy, minor procedures and long-term care for chronic skin disease.",
+    "conditions": ["Acne and pigmentation", "Eczema and psoriasis", "Hair loss", "Skin allergies and infections", "Sexually transmitted infections"],
+    "services": ["Dermatology consultation", "Minor skin procedures", "Chronic skin disease management", "Hair and scalp assessment", "Screening and counselling"],
+    "sort_order": 13
+  },
+  {
+    "slug": "geriatric-medicine",
+    "name": "Geriatric Medicine",
+    "category": "medical_surgical",
+    "tagline": "Thoughtful care for older adults",
+    "description": "Geriatric Medicine focuses on the health of older adults, including mobility, memory, medication safety and chronic disease. The approach is holistic and coordinated with family members and other specialists.",
+    "conditions": ["Falls and frailty", "Memory decline", "Multiple chronic conditions", "Medication review", "Mobility and balance problems"],
+    "services": ["Comprehensive geriatric assessment", "Memory evaluation", "Falls risk assessment", "Medication review", "Family counselling"],
+    "sort_order": 14
+  },
+  {
+    "slug": "physical-medicine-and-rehabilitation",
+    "name": "Physical Medicine and Rehabilitation",
+    "category": "medical_surgical",
+    "tagline": "Regaining function and independence",
+    "description": "Rehabilitation physicians guide recovery after injury, stroke or surgery with physiotherapy, occupational therapy and pain management. Programmes are tailored to each patient's functional goals.",
+    "conditions": ["Stroke and neuro rehabilitation", "Post-surgical stiffness", "Chronic musculoskeletal pain", "Sports injury recovery", "Disability support"],
+    "services": ["Rehabilitation assessment", "Physiotherapy planning", "Occupational therapy referral", "Pain management", "Prosthetic and orthotic coordination"],
+    "sort_order": 15
+  },
+  {
+    "slug": "dental-and-oral-health",
+    "name": "Dental & Oral Health",
+    "category": "medical_surgical",
+    "tagline": "Oral surgery, orthodontics and dental care",
+    "description": "Dental and oral health services include oral and maxillofacial surgery, orthodontics and paediatric dentistry. Treatment options are discussed after examination and any necessary imaging.",
+    "conditions": ["Impacted teeth", "Facial trauma and oral surgery needs", "Orthodontic concerns", "Dental caries and gum disease", "Paediatric dental concerns"],
+    "services": ["Oral and maxillofacial surgery", "Orthodontics", "Paediatric dentistry", "Dental consultation", "Oral health guidance"],
+    "sort_order": 16
+  },
+  {
+    "slug": "cardiology",
+    "name": "Cardiology",
+    "category": "super_specialty",
+    "tagline": "Advanced heart care close to home",
+    "description": "Cardiology diagnoses and treats heart disease, from blood pressure and rhythm disorders to coronary artery disease and heart failure. Interventional procedures and device implantation are planned with the patient's cardiologist.",
+    "conditions": ["Coronary artery disease", "Heart failure", "Arrhythmia and palpitations", "Hypertension", "Valvular heart disease"],
+    "services": ["Cardiology consultation", "ECG and echocardiography", "Stress testing", "Angiography and angioplasty", "Pacemaker and device implantation"],
+    "sort_order": 17
+  },
+  {
+    "slug": "cardiovascular-and-thoracic-surgery",
+    "name": "Cardiovascular and Thoracic Surgery",
+    "category": "super_specialty",
+    "tagline": "Surgical expertise for heart, lungs and chest",
+    "description": "Cardiovascular and thoracic surgeons perform bypass, valve, congenital cardiac, lung and chest procedures. Each case is reviewed by the surgical team before a treatment plan is proposed.",
+    "conditions": ["Blocked coronary arteries", "Heart valve disease", "Congenital heart defects", "Lung and chest conditions", "Thoracic tumours"],
+    "services": ["Coronary artery bypass surgery", "Valve surgery", "Paediatric cardiac surgery", "Lung and thoracic surgery", "Vascular surgery"],
+    "sort_order": 18
+  },
+  {
+    "slug": "nephrology",
+    "name": "Nephrology",
+    "category": "super_specialty",
+    "tagline": "Kidney care from diagnosis to dialysis",
+    "description": "Nephrology manages acute and chronic kidney disease, hypertension related to the kidneys, and dialysis. Kidney transplant evaluation and post-transplant care are coordinated with the hospital's transplant team.",
+    "conditions": ["Chronic kidney disease", "Acute kidney injury", "Kidney stones and recurrent infection", "Hypertension", "Dialysis support"],
+    "services": ["Nephrology consultation", "Haemodialysis", "Kidney biopsy", "Transplant evaluation coordination", "Vascular access procedures"],
+    "sort_order": 19
+  },
+  {
+    "slug": "endocrinology",
+    "name": "Endocrinology",
+    "category": "super_specialty",
+    "tagline": "Hormonal balance and metabolic health",
+    "description": "Endocrinology treats diabetes, thyroid, adrenal, pituitary and bone metabolism disorders. Care plans include long-term monitoring for international patients who may return home after initial treatment.",
+    "conditions": ["Diabetes and its complications", "Thyroid disorders", "Adrenal and pituitary conditions", "Osteoporosis", "Obesity and metabolic syndrome"],
+    "services": ["Diabetes clinic", "Thyroid evaluation", "Hormonal testing", "Bone health assessment", "Insulin initiation and review"],
+    "sort_order": 20
+  },
+  {
+    "slug": "gastroenterology",
+    "name": "Gastroenterology",
+    "category": "super_specialty",
+    "tagline": "Digestive care, from reflux to liver disease",
+    "description": "Gastroenterology evaluates and treats conditions of the stomach, intestines, liver, gallbladder and pancreas. Endoscopy services and medical management are planned by the treating gastroenterologist.",
+    "conditions": ["Acid reflux and peptic ulcer", "Irritable bowel syndrome", "Inflammatory bowel disease", "Liver and biliary disease", "Pancreatitis"],
+    "services": ["Gastroenterology consultation", "Upper GI endoscopy", "Colonoscopy", "ERCP", "Liver clinic"],
+    "sort_order": 21
+  },
+  {
+    "slug": "urology",
+    "name": "Urology",
+    "category": "super_specialty",
+    "tagline": "Urinary and urological care for all ages",
+    "description": "Urology treats urinary tract and male reproductive conditions, including stones, prostate disease and urological cancers. Both endoscopic and laparoscopic approaches are considered as appropriate.",
+    "conditions": ["Kidney and bladder stones", "Prostate enlargement", "Urinary tract infection", "Urinary incontinence", "Urological cancers"],
+    "services": ["Urology consultation", "Stone treatment", "Prostate surgery", "Laparoscopic urology", "Uro-oncology care"],
+    "sort_order": 22
+  },
+  {
+    "slug": "neurology",
+    "name": "Neurology",
+    "category": "super_specialty",
+    "tagline": "Expert diagnosis for brain, nerve and muscle",
+    "description": "Neurology manages stroke, epilepsy, headache, movement disorders and nerve conditions. Diagnosis uses clinical assessment with EEG, EMG and imaging as needed.",
+    "conditions": ["Stroke and transient ischaemic attack", "Epilepsy", "Migraine and headache", "Parkinson's disease and movement disorders", "Peripheral neuropathy"],
+    "services": ["Neurology consultation", "EEG", "EMG and nerve conduction studies", "Stroke care", "Movement disorder clinic"],
+    "sort_order": 23
+  },
+  {
+    "slug": "neurosurgery",
+    "name": "Neurosurgery",
+    "category": "super_specialty",
+    "tagline": "Precision surgery for brain and spine",
+    "description": "Neurosurgery treats brain, skull, spine and peripheral nerve conditions requiring surgical care. Planning includes detailed imaging review and discussion of surgical and non-surgical options.",
+    "conditions": ["Brain tumours", "Intracranial bleeding and aneurysms", "Spine and disc disease", "Head injury", "Hydrocephalus"],
+    "services": ["Neurosurgical consultation", "Brain and skull surgery", "Spine surgery", "Neuro intensive care", "Trauma neurosurgery"],
+    "sort_order": 24
+  },
+  {
+    "slug": "genetics",
+    "name": "Genetics",
+    "category": "super_specialty",
+    "tagline": "Understanding inherited conditions",
+    "description": "Clinical genetics supports families with inherited conditions, developmental concerns and prenatal questions. Genetic counselling is provided before and after any testing.",
+    "conditions": ["Hereditary cancer risk", "Developmental delay", "Congenital anomalies", "Prenatal genetic concerns", "Rare inherited disorders"],
+    "services": ["Genetic counselling", "Genetic testing coordination", "Family screening advice", "Prenatal genetics discussion", "Specialist referral"],
+    "sort_order": 25
+  },
+  {
+    "slug": "paediatric-nephrology",
+    "name": "Paediatric Nephrology",
+    "category": "super_specialty",
+    "tagline": "Kidney care designed for children",
+    "description": "Paediatric Nephrology cares for children with kidney and urinary conditions, from nephrotic syndrome to chronic kidney disease. Treatment is adapted to the child's age, growth and long-term needs.",
+    "conditions": ["Nephrotic syndrome", "Urinary tract infection in children", "Chronic kidney disease", "Hypertension in children", "Congenital kidney anomalies"],
+    "services": ["Paediatric nephrology consultation", "Urine and renal function evaluation", "Dialysis support for children", "Growth monitoring", "Long-term follow-up"],
+    "sort_order": 26
+  },
+  {
+    "slug": "paediatric-surgery",
+    "name": "Paediatric Surgery",
+    "category": "super_specialty",
+    "tagline": "Surgical care for newborns and children",
+    "description": "Paediatric Surgery treats congenital and acquired surgical conditions in children, including newborn surgery and minimally invasive procedures. Care is planned with the child's paediatrician and family.",
+    "conditions": ["Hernia in children", "Undescended testis", "Congenital digestive anomalies", "Appendicitis", "Paediatric urological conditions"],
+    "services": ["Paediatric surgical consultation", "Newborn surgery", "Paediatric laparoscopy", "Circumcision and day-care surgery", "Post-operative follow-up"],
+    "sort_order": 27
+  },
+  {
+    "slug": "plastic-surgery",
+    "name": "Plastic Surgery",
+    "category": "super_specialty",
+    "tagline": "Reconstruction, restoration and refinement",
+    "description": "Plastic Surgery covers reconstructive procedures after trauma, burns and cancer, as well as hand and cosmetic surgery. Suitability for any procedure is confirmed after personal consultation.",
+    "conditions": ["Scars and burns", "Cleft lip and palate", "Hand injuries", "Breast reconstruction", "Cosmetic concerns"],
+    "services": ["Reconstructive surgery", "Cleft and craniofacial surgery", "Hand surgery", "Breast reconstruction", "Cosmetic surgery consultation"],
+    "sort_order": 28
+  },
+  {
+    "slug": "rheumatology",
+    "name": "Rheumatology",
+    "category": "super_specialty",
+    "tagline": "Swelling, pain and autoimmune conditions",
+    "description": "Rheumatology diagnoses and treats autoimmune and inflammatory joint disease. Care includes long-term disease control, medication monitoring and joint protection.",
+    "conditions": ["Rheumatoid arthritis", "Lupus (SLE)", "Ankylosing spondylitis", "Gout and crystal arthritis", "Vasculitis"],
+    "services": ["Rheumatology consultation", "Autoimmune testing", "Biologic therapy planning", "Joint injection", "Long-term disease monitoring"],
+    "sort_order": 29
+  },
+  {
+    "slug": "surgical-gastroenterology",
+    "name": "Surgical Gastroenterology",
+    "category": "super_specialty",
+    "tagline": "Advanced surgery for digestive organs",
+    "description": "Surgical Gastroenterology performs complex hepatobiliary, pancreatic and gastrointestinal surgery, including minimally invasive approaches. Each case is discussed with the gastroenterology and oncology teams as needed.",
+    "conditions": ["Gallbladder and bile duct disease", "Liver and pancreatic conditions", "GI cancers", "Complex hernia", "Obesity and metabolic surgery assessment"],
+    "services": ["Laparoscopic GI surgery", "Hepatobiliary surgery", "Pancreatic surgery", "GI oncology surgery", "Metabolic surgery assessment"],
+    "sort_order": 30
+  },
+  {
+    "slug": "medical-oncology",
+    "name": "Medical Oncology",
+    "category": "super_specialty",
+    "tagline": "Modern drug therapy for cancer",
+    "description": "Medical Oncology provides chemotherapy, targeted therapy and immunotherapy for solid tumours and blood cancers. Treatment plans follow diagnostic work-up and multidisciplinary review.",
+    "conditions": ["Breast cancer", "Lung cancer", "Gastrointestinal cancers", "Lymphoma and leukaemia", "Cancer-related symptoms"],
+    "services": ["Oncology consultation", "Chemotherapy", "Targeted therapy", "Immunotherapy", "Day-care chemotherapy"],
+    "sort_order": 31
+  },
+  {
+    "slug": "surgical-oncology",
+    "name": "Surgical Oncology",
+    "category": "super_specialty",
+    "tagline": "Cancer surgery with reconstruction in mind",
+    "description": "Surgical Oncology performs cancer operations across breast, head and neck, gastrointestinal and other sites. Where appropriate, reconstructive techniques are planned with plastic surgery.",
+    "conditions": ["Breast cancer", "Head and neck cancer", "Gastrointestinal cancer", "Soft tissue tumours", "Thyroid cancer"],
+    "services": ["Cancer surgery", "Breast conservation and reconstruction", "Head and neck surgery", "Limb salvage surgery", "Post-operative oncology follow-up"],
+    "sort_order": 32
+  },
+  {
+    "slug": "paediatric-hemato-oncology",
+    "name": "Paediatric Hemato-Oncology",
+    "category": "super_specialty",
+    "tagline": "Specialist care for childhood cancers and blood disorders",
+    "description": "Paediatric Hemato-Oncology treats children with blood disorders and cancers, including leukaemia, lymphoma and solid tumours. Care is delivered with paediatric support services and family involvement.",
+    "conditions": ["Childhood leukaemia", "Lymphoma", "Solid tumours in children", "Thalassaemia and anaemia", "Bleeding disorders"],
+    "services": ["Paediatric oncology consultation", "Chemotherapy", "Transfusion support", "Bone marrow evaluation", "Long-term follow-up"],
+    "sort_order": 33
+  },
+  {
+    "slug": "audiology",
+    "name": "Audiology",
+    "category": "ancillary",
+    "tagline": "Hearing assessment and rehabilitation",
+    "description": "Audiology provides hearing and balance assessment for children and adults. Findings are explained clearly, and hearing aid options are discussed when appropriate.",
+    "conditions": ["Hearing loss in adults", "Paediatric hearing concerns", "Tinnitus", "Balance disorders", "Newborn hearing screening follow-up"],
+    "services": ["Audiometry", "Hearing aid fitting", "Tympanometry", "Newborn hearing screening", "Speech and hearing coordination"],
+    "sort_order": 34
+  },
+  {
+    "slug": "language-and-speech-therapy",
+    "name": "Language and Speech Therapy",
+    "category": "ancillary",
+    "tagline": "Helping every voice be heard",
+    "description": "Speech and language therapy supports children and adults with communication and swallowing difficulties. Therapy plans are goal-based and reviewed at regular intervals.",
+    "conditions": ["Speech delay in children", "Stammering", "Aphasia after stroke", "Swallowing difficulty", "Voice disorders"],
+    "services": ["Speech and language assessment", "Paediatric speech therapy", "Adult language therapy", "Swallowing therapy", "Voice therapy"],
+    "sort_order": 35
+  },
+  {
+    "slug": "diet-and-nutrition",
+    "name": "Diet and Nutrition",
+    "category": "ancillary",
+    "tagline": "Practical nutrition for recovery and wellbeing",
+    "description": "Dietitians prepare individualised nutrition plans for medical conditions, surgery recovery and weight goals. Advice is adjusted for international patients' local food habits.",
+    "conditions": ["Diabetes and cardiac diets", "Kidney disease diets", "Pre and post-surgical nutrition", "Weight management", "Pregnancy and paediatric nutrition"],
+    "services": ["Nutrition assessment", "Individual diet planning", "Therapeutic diets", "Enteral nutrition guidance", "Follow-up review"],
+    "sort_order": 36
+  },
+  {
+    "slug": "physiotherapy",
+    "name": "Physiotherapy",
+    "category": "ancillary",
+    "tagline": "Movement, recovery and pain relief",
+    "description": "Physiotherapy helps patients recover movement and strength after injury, surgery or illness. Exercise-based programmes are taught in person and can be continued at home with guidance.",
+    "conditions": ["Post-surgical stiffness", "Back and neck pain", "Stroke recovery", "Sports injuries", "Respiratory conditions"],
+    "services": ["Physiotherapy assessment", "Manual therapy", "Exercise programme", "Chest physiotherapy", "Neuro rehabilitation"],
+    "sort_order": 37
+  },
+  {
+    "slug": "clinical-psychology",
+    "name": "Clinical Psychology",
+    "category": "ancillary",
+    "tagline": "Evidence-based psychological support",
+    "description": "Clinical psychology provides assessment and psychological therapy for adults and children. Sessions are confidential and can complement psychiatric care.",
+    "conditions": ["Anxiety and stress", "Low mood", "Adjustment to illness", "Child behavioural concerns", "Sleep difficulties"],
+    "services": ["Psychological assessment", "Counselling and therapy", "Cognitive behavioural therapy", "Family support", "Follow-up sessions"],
+    "sort_order": 38
+  }
+]

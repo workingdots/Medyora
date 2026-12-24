@@ -1,0 +1,75 @@
+{
+  "content": {
+    "hero": {
+      "eyebrow": "International Healthcare Coordination · Mangalore, India",
+      "headline": "Your Health Journey, Thoughtfully Guided.",
+      "subheadline": "Access trusted healthcare in India through personalized medical coordination, specialist consultations and comprehensive international patient assistance."
+    },
+    "contact": {
+      "email": "",
+      "whatsapp": "",
+      "phone": "",
+      "address": "Mangalore, Karnataka, India",
+      "hours": "Coordinator replies are sent during India Standard Time working hours."
+    },
+    "disclaimers": {
+      "treatment_cost": "Treatment estimates are shared only when the hospital provides them. Final treatment costs are determined by the hospital after medical assessment.",
+      "verification": "Doctor listings are compiled from the hospital's official doctor directory. Experience, languages and consultation availability are shown only once verified; anything not yet verified is marked as awaiting verification inside the MEDYORA team dashboard.",
+      "telemedicine": "Video consultations are conducted by authorised medical professionals with hospital approval and under applicable telemedicine requirements. A video consultation request is never treated as a confirmed appointment until MEDYORA confirms the schedule with you."
+    },
+    "video_consultation": {
+      "headline": "Your Doctor, Wherever You Are.",
+      "subheadline": "Expert Medical Guidance, Before and Beyond Your Journey."
+    }
+  },
+  "hospital": {
+    "slug": "kmc-hospital-mangalore",
+    "name": "KMC Hospital, Mangalore",
+    "short_name": "KMC Hospital",
+    "summary": "MEDYORA's initial hospital collaborator in Mangalore, Karnataka, India.",
+    "description": "KMC Hospital, Mangalore is part of Manipal Hospitals and is MEDYORA's initial hospital collaborator. The departments and doctor listings published on MEDYORA are sourced from the hospital's official website and are verified against it before publication.",
+    "address": "KMC Hospital, Tower-2, opposite Jyothi Theatre, Balmatta",
+    "city": "Mangalore",
+    "state": "Karnataka",
+    "country": "India",
+    "website_url": "https://www.manipalhospitals.com/mangalore/",
+    "official_doctors_url": "https://www.manipalhospitals.com/mangalore/doctors/",
+    "departments": [
+      "General Medicine",
+      "General Surgery",
+      "Obstetrics and Gynaecology",
+      "Orthopaedics",
+      "Paediatrics",
+      "Emergency Medicine",
+      "ENT",
+      "Ophthalmology",
+      "Psychiatry",
+      "Anaesthesiology",
+      "Radiodiagnosis and Imaging",
+      "Respiratory Medicine",
+      "Dermatology",
+      "Cardiology",
+      "Cardiovascular and Thoracic Surgery",
+      "Nephrology",
+      "Endocrinology",
+      "Gastroenterology",
+      "Urology",
+      "Neurology",
+      "Neurosurgery",
+      "Paediatric Nephrology",
+      "Paediatric Surgery",
+      "Plastic Surgery",
+      "Rheumatology",
+      "Surgical Gastroenterology",
+      "Medical Oncology",
+      "Surgical Oncology",
+      "Paediatric Hemato-Oncology",
+      "Audiology",
+      "Diet and Nutrition"
+    ],
+    "facilities": [],
+    "partnership_status": "initial_collaboration",
+    "partnership_verified": true,
+    "is_active": true
+  }
+}

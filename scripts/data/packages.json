@@ -1,0 +1,64 @@
+{
+  "packages": [
+    {
+      "slug": "essential",
+      "name": "Essential",
+      "tier": 1,
+      "tagline": "Core coordination for a confident start",
+      "description": "For patients who have identified their treatment need and want reliable coordination with the hospital before travelling.",
+      "features": [
+        "Appointment coordination",
+        "Medical enquiry assistance",
+        "Treatment estimate coordination",
+        "Basic travel guidance"
+      ],
+      "sort_order": 1
+    },
+    {
+      "slug": "comfort",
+      "name": "Comfort",
+      "tier": 2,
+      "tagline": "A supported arrival and stay",
+      "description": "For patients who want MEDYORA to manage the practical details of arriving in Mangalore and settling in around their treatment.",
+      "features": [
+        "All Essential services",
+        "Accommodation arrangements",
+        "Airport pickup coordination",
+        "Local transportation",
+        "Food coordination",
+        "Dedicated patient assistance"
+      ],
+      "sort_order": 2
+    },
+    {
+      "slug": "premium",
+      "name": "Premium",
+      "tier": 3,
+      "tagline": "A fully personalised concierge journey",
+      "description": "For patients and families who prefer a higher level of personal attention, accommodation choice and itinerary planning throughout the journey.",
+      "features": [
+        "All Comfort services",
+        "Premium accommodation options",
+        "Personalized travel itinerary",
+        "Enhanced concierge assistance",
+        "Family member coordination",
+        "Additional personalized arrangements"
+      ],
+      "sort_order": 3
+    }
+  ],
+  "addons": [
+    { "slug": "airport-pickup", "name": "Airport pickup coordination", "category": "travel", "description": "Coordination of a vehicle to receive the patient and family at Mangalore International Airport.", "sort_order": 1 },
+    { "slug": "accommodation-assistance", "name": "Accommodation assistance", "category": "stay", "description": "Shortlisting and booking support for hotels or serviced stays near the hospital.", "sort_order": 2 },
+    { "slug": "local-transport", "name": "Local transportation", "category": "travel", "description": "Coordination of local transport for hospital visits, investigations and discharge.", "sort_order": 3 },
+    { "slug": "food-coordination", "name": "Food and dietary coordination", "category": "stay", "description": "Guidance on meal options that suit the patient's dietary requirements and treatment plan.", "sort_order": 4 },
+    { "slug": "language-interpreter", "name": "Language assistance", "category": "support", "description": "Coordination of interpretation support during hospital visits where available.", "sort_order": 5 },
+    { "slug": "medical-report-coordination", "name": "Medical report coordination", "category": "clinical", "description": "Organising and forwarding medical reports to the treating specialist before consultation.", "sort_order": 6 },
+    { "slug": "treatment-estimate-coordination", "name": "Treatment estimate coordination", "category": "clinical", "description": "Requesting a written treatment estimate from the hospital after specialist review.", "sort_order": 7 },
+    { "slug": "visa-documentation-guidance", "name": "Travel documentation and visa guidance", "category": "travel", "description": "Guidance on the documents typically needed for a medical visit to India.", "sort_order": 8 },
+    { "slug": "video-consultation-coordination", "name": "Video consultation coordination", "category": "clinical", "description": "Scheduling a one-to-one video consultation with the chosen specialist.", "sort_order": 9 },
+    { "slug": "post-treatment-follow-up", "name": "Post-treatment follow-up coordination", "category": "clinical", "description": "Coordinating follow-up appointments and video consultations after discharge.", "sort_order": 10 },
+    { "slug": "family-support", "name": "Family and accompanying-person support", "category": "support", "description": "Practical assistance for family members travelling with the patient.", "sort_order": 11 },
+    { "slug": "personalized-itinerary", "name": "Personalized travel itinerary", "category": "travel", "description": "A day-by-day itinerary covering travel, hospital visits and recovery time.", "sort_order": 12 }
+  ]
+}
