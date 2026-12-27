@@ -39,6 +39,12 @@ function checkbox(formData: FormData, key: string) {
   return formData.get(key) === 'on'
 }
 
+function isoDate(value: string) {
+  if (!value) return null
+  const date = new Date(value)
+  return Number.isNaN(date.getTime()) ? null : date.toISOString()
+}
+
 function lines(formData: FormData, key: string): string[] {
   return text(formData, key)
     .split(/\r?\n/)
@@ -112,12 +118,14 @@ export async function updateDoctorAction(formData: FormData) {
 
   const experience = integer(formData, 'experience_years')
   const lastVerifiedRaw = text(formData, 'last_verified_at')
+  const fullName = text(formData, 'full_name')
+  const slug = slugify(text(formData, 'slug') || fullName) || `doctor-${id.slice(0, 8)}`
 
   const { error } = await admin
     .from('doctors')
     .update({
-      full_name: text(formData, 'full_name'),
-      slug: slugify(text(formData, 'slug')),
+      full_name: fullName,
+      slug,
       doctor_code: optionalText(formData, 'doctor_code'),
       department: optionalText(formData, 'department'),
       designation: optionalText(formData, 'designation'),
@@ -134,7 +142,7 @@ export async function updateDoctorAction(formData: FormData) {
       video_consultation_eligible: checkbox(formData, 'video_consultation_eligible'),
       publication_status: publicationStatus,
       source_url: optionalText(formData, 'source_url'),
-      last_verified_at: lastVerifiedRaw ? new Date(lastVerifiedRaw).toISOString() : null,
+      last_verified_at: isoDate(lastVerifiedRaw),
     })
     .eq('id', id)
 
@@ -324,11 +332,16 @@ export async function updateSpecialtyAction(formData: FormData) {
   if (!SPECIALTY_CATEGORY_VALUES.includes(category)) {
     redirect(withNotice(`/admin/specialties/${id}`, 'error', 'Invalid category'))
   }
+  const name = text(formData, 'name')
+  const slug = slugify(text(formData, 'slug') || name)
+  if (!name || !slug) {
+    redirect(withNotice(`/admin/specialties/${id}`, 'error', 'Name and slug are required'))
+  }
   const { error } = await admin
     .from('specialties')
     .update({
-      slug: slugify(text(formData, 'slug')),
-      name: text(formData, 'name'),
+      slug,
+      name,
       category,
       tagline: optionalText(formData, 'tagline'),
       description: text(formData, 'description'),
@@ -341,7 +354,7 @@ export async function updateSpecialtyAction(formData: FormData) {
   if (error) redirect(withNotice(`/admin/specialties/${id}`, 'error', error.code === '23505' ? 'That slug already exists' : 'Could not save specialty'))
   revalidatePath('/admin/specialties')
   revalidatePath('/specialties')
-  revalidatePath(`/specialties/${slugify(text(formData, 'slug'))}`)
+  revalidatePath(`/specialties/${slug}`)
   redirect(withNotice(`/admin/specialties/${id}`, 'saved'))
 }
 
