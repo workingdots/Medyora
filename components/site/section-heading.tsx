@@ -27,7 +27,7 @@ export function SectionHeading({
     >
       <div className={cn('flex items-center gap-3', align === 'center' && 'justify-center')}>
         <GoldRule />
-        <span className="eyebrow">{eyebrow}</span>
+        <span className={cn('eyebrow', tone === 'light' && 'text-gold-deep')}>{eyebrow}</span>
       </div>
       <Reveal y={22} delay={0.05}>
         <h2

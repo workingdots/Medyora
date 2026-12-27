@@ -18,7 +18,7 @@ import { MAIN_NAV, SERVICE_NAV } from '@/lib/site'
 
 const MOBILE_NAV = [...MAIN_NAV.slice(0, 2), ...SERVICE_NAV, ...MAIN_NAV.slice(2)]
 
-function Wordmark() {
+function Wordmark({ light = false }: { light?: boolean }) {
   const reduceMotion = useReducedMotion()
 
   return (
@@ -30,12 +30,20 @@ function Wordmark() {
       animate={{ opacity: 1, x: 0 }}
       transition={{ duration: 0.65, ease: EASE.out, delay: 0.08 }}
     >
-      <span className="font-serif text-[1.55rem] leading-none tracking-[0.24em] text-primary-foreground">
+      <span
+        className={cn(
+          'font-serif text-[1.55rem] leading-none tracking-[0.24em] transition-colors',
+          light ? 'text-foreground' : 'text-primary-foreground',
+        )}
+      >
         MEDYORA
       </span>
       <span
         aria-hidden="true"
-        className="h-1.5 w-1.5 rounded-full bg-gold transition-transform duration-300 group-hover:scale-150"
+        className={cn(
+          'h-1.5 w-1.5 rounded-full transition-[transform,background-color] duration-300 group-hover:scale-150',
+          light ? 'bg-gold-deep' : 'bg-gold',
+        )}
       />
     </MotionLink>
   )
@@ -86,9 +94,23 @@ export function SiteHeader() {
   const isActive = (href: string) => pathname === href || pathname.startsWith(`${href}/`)
   const servicesActive = SERVICE_NAV.some((item) => isActive(item.href))
   const solid = scrolled || mobileOpen || servicesOpen
+  // The homepage intro is a light sky wash, so the bar uses ink while it floats transparently.
+  const overSky = pathname === '/' && !solid
+  const indicatorClass = overSky ? 'bg-gold-deep' : 'bg-gold'
+  const navLinkClass = (active: boolean) =>
+    cn(
+      'relative text-[13px] font-medium tracking-[0.02em] transition-colors',
+      overSky
+        ? active
+          ? 'text-gold-deep'
+          : 'text-foreground/80 hover:text-gold-deep'
+        : active
+          ? 'text-gold'
+          : 'text-primary-foreground/80 hover:text-gold',
+    )
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 text-primary-foreground">
+    <header className="fixed inset-x-0 top-0 z-50">
       <motion.div
         initial={reduceMotion ? false : { y: -18, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
@@ -101,7 +123,7 @@ export function SiteHeader() {
         )}
       >
         <div className="mx-auto flex h-[72px] w-full max-w-7xl items-center justify-between gap-6 px-5 sm:px-8 lg:px-12">
-          <Wordmark />
+          <Wordmark light={overSky} />
 
           <nav aria-label="Primary" className="hidden items-center gap-7 lg:flex">
             {MAIN_NAV.slice(0, 2).map((item) => {
@@ -111,17 +133,17 @@ export function SiteHeader() {
                   key={item.href}
                   href={item.href}
                   aria-current={active ? 'page' : undefined}
-                  className={cn(
-                    'relative text-[13px] font-medium tracking-[0.02em] transition-colors hover:text-gold',
-                    active ? 'text-gold' : 'text-primary-foreground/80',
-                  )}
+                  className={navLinkClass(active)}
                 >
                   {item.label}
                   {active && (
                     <motion.span
                       layoutId="primary-nav-indicator"
                       transition={TRANSITION.softSpring}
-                      className="absolute -bottom-1.5 left-0 right-0 h-px bg-gold"
+                      className={cn(
+                        'absolute -bottom-1.5 left-0 right-0 h-px',
+                        indicatorClass,
+                      )}
                     />
                   )}
                 </Link>
@@ -134,10 +156,7 @@ export function SiteHeader() {
                 onClick={() => setServicesOpen((open) => !open)}
                 aria-expanded={servicesOpen}
                 aria-haspopup="true"
-                className={cn(
-                  'relative flex items-center gap-1 text-[13px] font-medium tracking-[0.02em] transition-colors hover:text-gold',
-                  servicesActive ? 'text-gold' : 'text-primary-foreground/80',
-                )}
+                className={cn(navLinkClass(servicesActive), 'flex items-center gap-1')}
               >
                 Patient Services
                 <motion.span
@@ -152,7 +171,7 @@ export function SiteHeader() {
                   <motion.span
                     layoutId="primary-nav-indicator"
                     transition={TRANSITION.softSpring}
-                    className="absolute -bottom-1.5 left-0 right-0 h-px bg-gold"
+                    className={cn('absolute -bottom-1.5 left-0 right-0 h-px', indicatorClass)}
                   />
                 )}
               </button>
@@ -210,17 +229,17 @@ export function SiteHeader() {
                   key={item.href}
                   href={item.href}
                   aria-current={active ? 'page' : undefined}
-                  className={cn(
-                    'relative text-[13px] font-medium tracking-[0.02em] transition-colors hover:text-gold',
-                    active ? 'text-gold' : 'text-primary-foreground/80',
-                  )}
+                  className={navLinkClass(active)}
                 >
                   {item.label}
                   {active && (
                     <motion.span
                       layoutId="primary-nav-indicator"
                       transition={TRANSITION.softSpring}
-                      className="absolute -bottom-1.5 left-0 right-0 h-px bg-gold"
+                      className={cn(
+                        'absolute -bottom-1.5 left-0 right-0 h-px',
+                        indicatorClass,
+                      )}
                     />
                   )}
                 </Link>
@@ -234,7 +253,12 @@ export function SiteHeader() {
               whileHover={{ y: -1 }}
               whileTap={{ scale: 0.97 }}
               transition={TRANSITION.fast}
-              className="hidden h-10 items-center border border-gold px-5 text-[12px] font-semibold uppercase tracking-[0.18em] text-gold transition-colors hover:bg-gold hover:text-primary sm:inline-flex"
+              className={cn(
+                'hidden h-10 items-center border px-5 text-[12px] font-semibold uppercase tracking-[0.18em] transition-colors sm:inline-flex',
+                overSky
+                  ? 'border-primary text-primary hover:bg-primary hover:text-primary-foreground'
+                  : 'border-gold text-gold hover:bg-gold hover:text-primary',
+              )}
             >
               Request Appointment
             </MotionLink>
@@ -245,7 +269,12 @@ export function SiteHeader() {
               aria-controls="mobile-nav"
               aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
               whileTap={{ scale: 0.94 }}
-              className="inline-flex size-11 items-center justify-center border border-primary-foreground/20 text-primary-foreground transition-colors hover:border-gold hover:text-gold lg:hidden"
+              className={cn(
+                'inline-flex size-11 items-center justify-center border transition-colors lg:hidden',
+                overSky
+                  ? 'border-foreground/25 text-foreground hover:border-gold-deep hover:text-gold-deep'
+                  : 'border-primary-foreground/20 text-primary-foreground hover:border-gold hover:text-gold',
+              )}
             >
               <AnimatePresence mode="wait" initial={false}>
                 <motion.span

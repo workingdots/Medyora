@@ -41,6 +41,10 @@
   --color-mist: var(--mist);
   --color-gold: var(--gold);
   --color-gold-soft: var(--gold-soft);
+  --color-gold-deep: var(--gold-deep);
+  --color-sky-soft: var(--sky-soft);
+  --color-sky: var(--sky);
+  --color-sky-deep: var(--sky-deep);
   --color-ink-soft: var(--ink-soft);
   --font-sans: var(--font-body);
   --font-serif: var(--font-display);
@@ -56,12 +60,19 @@
 :root {
   color-scheme: light;
   --navy: #071b33;
-  --mist: #f3f6f9;
+  --mist: #e6f3fd;
   --gold: #c7a46a;
   --gold-soft: #eadfc9;
-  --ink-soft: #4b5f73;
+  /* Deep bronze-gold keeps the champagne accent readable on light sky surfaces */
+  --gold-deep: #6b4f1d;
+  --ink-soft: #46607a;
 
-  --background: #ffffff;
+  /* Sky wash: intro backdrop and the light-blue site surfaces */
+  --sky-soft: #f5fbff;
+  --sky: #dcefff;
+  --sky-deep: #b9def9;
+
+  --background: #eef7ff;
   --foreground: #071b33;
   --card: #ffffff;
   --card-foreground: #071b33;
@@ -69,16 +80,16 @@
   --popover-foreground: #071b33;
   --primary: #071b33;
   --primary-foreground: #ffffff;
-  --secondary: #f3f6f9;
+  --secondary: #dfeffd;
   --secondary-foreground: #071b33;
-  --muted: #f3f6f9;
-  --muted-foreground: #4b5f73;
+  --muted: #e6f3fd;
+  --muted-foreground: #46607a;
   --accent: #c7a46a;
   --accent-foreground: #071b33;
   --destructive: #b42318;
   --destructive-foreground: #ffffff;
-  --border: #dce4ec;
-  --input: #c9d4df;
+  --border: #cde2f3;
+  --input: #b8d4ea;
   --ring: #c7a46a;
   --chart-1: #071b33;
   --chart-2: #c7a46a;
@@ -155,6 +166,27 @@
 }
 
 @layer utilities {
+  /* Animated sky wash behind the homepage intro */
+  .hero-sky {
+    background-color: var(--sky);
+  }
+  .hero-sky-layer {
+    position: absolute;
+    inset: -12%;
+    pointer-events: none;
+    background-image: linear-gradient(
+      150deg,
+      var(--sky-soft) 0%,
+      var(--sky) 46%,
+      var(--sky-deep) 100%
+    );
+    animation: sky-drift 26s ease-in-out infinite alternate;
+    will-change: transform;
+  }
+  /* Curtain wipe that reveals the intro photograph on load */
+  .hero-image-reveal {
+    animation: hero-image-reveal 1.35s cubic-bezier(0.33, 1, 0.68, 1) both;
+  }
   /* Very slow cinematic drift for the homepage hero photograph */
   .hero-drift {
     animation: hero-drift 26s ease-in-out infinite alternate;
@@ -178,6 +210,24 @@
   }
   to {
     transform: scale(1.09) translate3d(-1.2%, -1%, 0);
+  }
+}
+
+@keyframes sky-drift {
+  from {
+    transform: translate3d(-1.6%, -1%, 0) scale(1.02);
+  }
+  to {
+    transform: translate3d(1.6%, 1%, 0) scale(1.06);
+  }
+}
+
+@keyframes hero-image-reveal {
+  from {
+    clip-path: inset(0 0 0 100%);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
   }
 }
 
@@ -206,6 +256,14 @@
   .hero-drift {
     animation: none;
     transform: none;
+  }
+  .hero-sky-layer {
+    animation: none;
+    transform: none;
+  }
+  .hero-image-reveal {
+    animation: none;
+    clip-path: none;
   }
   .skeleton-shimmer {
     animation: none;
