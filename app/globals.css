@@ -60,7 +60,7 @@
 :root {
   color-scheme: light;
   --navy: #071b33;
-  --mist: #d9edfc;
+  --mist: #e6f3fd;
   --gold: #c7a46a;
   --gold-soft: #eadfc9;
   /* Deep bronze-gold keeps the champagne accent readable on light sky surfaces */
@@ -68,11 +68,11 @@
   --ink-soft: #46607a;
 
   /* Sky wash: intro backdrop and the light-blue site surfaces */
-  --sky-soft: #e9f5ff;
-  --sky: #c9e6fc;
-  --sky-deep: #a3d2f2;
+  --sky-soft: #f5fbff;
+  --sky: #dcefff;
+  --sky-deep: #b9def9;
 
-  --background: #e3f1fe;
+  --background: #eef7ff;
   --foreground: #071b33;
   --card: #ffffff;
   --card-foreground: #071b33;
@@ -80,16 +80,16 @@
   --popover-foreground: #071b33;
   --primary: #071b33;
   --primary-foreground: #ffffff;
-  --secondary: #cfe8fb;
+  --secondary: #dfeffd;
   --secondary-foreground: #071b33;
-  --muted: #d9edfc;
+  --muted: #e6f3fd;
   --muted-foreground: #46607a;
   --accent: #c7a46a;
   --accent-foreground: #071b33;
   --destructive: #b42318;
   --destructive-foreground: #ffffff;
-  --border: #b8d7ee;
-  --input: #a3c9e3;
+  --border: #cde2f3;
+  --input: #b8d4ea;
   --ring: #c7a46a;
   --chart-1: #071b33;
   --chart-2: #c7a46a;
