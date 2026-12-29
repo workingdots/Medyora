@@ -422,7 +422,7 @@ export function AppointmentForm({
                     className={cn(
                       'flex cursor-pointer gap-3 border p-4 transition-[border-color,background-color,box-shadow] duration-300',
                       values.consultationType === option.value
-                        ? 'border-gold bg-secondary shadow-[0_14px_34px_-26px_rgba(7,27,51,0.5)]'
+                        ? 'border-gold bg-secondary shadow-[0_14px_34px_-26px_rgba(6,52,62,0.5)]'
                         : 'border-border hover:border-gold/60',
                     )}
                   >
@@ -432,7 +432,7 @@ export function AppointmentForm({
                       value={option.value}
                       checked={values.consultationType === option.value}
                       onChange={() => setValue('consultationType', option.value)}
-                      className="mt-1 accent-[#c7a46a]"
+                      className="mt-1 accent-gold"
                     />
                     <span>
                       <span className="block text-sm font-medium text-foreground">{option.title}</span>
@@ -568,7 +568,7 @@ export function AppointmentForm({
                   checked={values.consent}
                   onChange={(event) => setValue('consent', event.target.checked)}
                   aria-invalid={Boolean(errors.consent_privacy)}
-                  className="mt-1 accent-[#c7a46a]"
+                  className="mt-1 accent-gold"
                 />
                 <span>
                   I consent to MEDYORA storing and processing my details for the purpose of coordinating

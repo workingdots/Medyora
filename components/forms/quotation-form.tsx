@@ -103,7 +103,7 @@ export function QuotationForm({
                 className={cn(
                   'flex h-full flex-col border p-6 text-left transition-[border-color,background-color,box-shadow] duration-300',
                   active
-                    ? 'border-gold bg-secondary shadow-[0_18px_40px_-28px_rgba(7,27,51,0.5)]'
+                    ? 'border-gold bg-secondary shadow-[0_18px_40px_-28px_rgba(6,52,62,0.5)]'
                     : 'border-border hover:border-gold/60',
                 )}
               >
@@ -199,7 +199,7 @@ export function QuotationForm({
                   value={addon.name}
                   checked={active}
                   onChange={() => toggleService(addon.name)}
-                  className="mt-1 accent-[#c7a46a]"
+                  className="mt-1 accent-gold"
                 />
                 <span>
                   <span className="block text-sm font-medium text-foreground">{addon.name}</span>

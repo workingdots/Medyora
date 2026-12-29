@@ -59,52 +59,53 @@
 
 :root {
   color-scheme: light;
-  --navy: #071b33;
-  --mist: #e6f3fd;
-  --gold: #c7a46a;
-  --gold-soft: #eadfc9;
-  /* Deep bronze-gold keeps the champagne accent readable on light sky surfaces */
-  --gold-deep: #6b4f1d;
-  --ink-soft: #46607a;
+  /* Palette sampled from the MEDYORA emblem: deep petrol teal and amber gold */
+  --navy: #06343d;
+  --mist: #dff1ef;
+  --gold: #c8962e;
+  --gold-soft: #f0dca9;
+  /* Deep bronze keeps the gold accent readable on pale aqua surfaces */
+  --gold-deep: #75510f;
+  --ink-soft: #3d6069;
 
-  /* Sky wash: intro backdrop and the light-blue site surfaces */
-  --sky-soft: #f5fbff;
-  --sky: #dcefff;
-  --sky-deep: #b9def9;
+  /* Aqua wash: intro backdrop and the light-teal site surfaces */
+  --sky-soft: #f7fcfc;
+  --sky: #dcf0ee;
+  --sky-deep: #b3dbd8;
 
-  --background: #eef7ff;
-  --foreground: #071b33;
+  --background: #f1f8f7;
+  --foreground: #042a31;
   --card: #ffffff;
-  --card-foreground: #071b33;
+  --card-foreground: #042a31;
   --popover: #ffffff;
-  --popover-foreground: #071b33;
-  --primary: #071b33;
+  --popover-foreground: #042a31;
+  --primary: #06343d;
   --primary-foreground: #ffffff;
-  --secondary: #dfeffd;
-  --secondary-foreground: #071b33;
-  --muted: #e6f3fd;
-  --muted-foreground: #46607a;
-  --accent: #c7a46a;
-  --accent-foreground: #071b33;
+  --secondary: #d8edeb;
+  --secondary-foreground: #042a31;
+  --muted: #e2f2f0;
+  --muted-foreground: #3d6069;
+  --accent: #c8962e;
+  --accent-foreground: #06343d;
   --destructive: #b42318;
   --destructive-foreground: #ffffff;
-  --border: #cde2f3;
-  --input: #b8d4ea;
-  --ring: #c7a46a;
-  --chart-1: #071b33;
-  --chart-2: #c7a46a;
-  --chart-3: #4b5f73;
-  --chart-4: #9fb0c0;
-  --chart-5: #eadfc9;
+  --border: #c5e0dd;
+  --input: #a7cfcb;
+  --ring: #c8962e;
+  --chart-1: #06343d;
+  --chart-2: #c8962e;
+  --chart-3: #3d6069;
+  --chart-4: #8fb9b6;
+  --chart-5: #f0dca9;
   --radius: 0.375rem;
-  --sidebar: #071b33;
+  --sidebar: #052c34;
   --sidebar-foreground: #ffffff;
-  --sidebar-primary: #c7a46a;
-  --sidebar-primary-foreground: #071b33;
+  --sidebar-primary: #c8962e;
+  --sidebar-primary-foreground: #052c34;
   --sidebar-accent: rgba(255, 255, 255, 0.08);
   --sidebar-accent-foreground: #ffffff;
   --sidebar-border: rgba(255, 255, 255, 0.12);
-  --sidebar-ring: #c7a46a;
+  --sidebar-ring: #c8962e;
 }
 
 @layer base {
@@ -127,8 +128,8 @@
     letter-spacing: -0.015em;
   }
   ::selection {
-    background: #c7a46a;
-    color: #071b33;
+    background: #c8962e;
+    color: #052c34;
   }
 }
 
@@ -210,7 +211,7 @@
     background-image: linear-gradient(
       105deg,
       transparent 42%,
-      rgba(255, 255, 255, 0.92) 50%,
+      rgba(255, 246, 214, 0.95) 50%,
       transparent 58%
     );
     background-size: 260% 100%;

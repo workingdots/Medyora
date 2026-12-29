@@ -190,7 +190,7 @@ export function SpecialtyDirectory({ specialties }: { specialties: SpecialtyWith
                     }
                     whileHover={reduceMotion ? undefined : { y: -6 }}
                     transition={TRANSITION.softSpring}
-                    className="group relative flex flex-col overflow-hidden border border-border bg-background p-6 transition-[border-color,box-shadow] duration-300 hover:border-gold/70 hover:shadow-[0_24px_48px_-28px_rgba(7,27,51,0.5)]"
+                    className="group relative flex flex-col overflow-hidden border border-border bg-background p-6 transition-[border-color,box-shadow] duration-300 hover:border-gold/70 hover:shadow-[0_24px_48px_-28px_rgba(6,52,62,0.5)]"
                   >
                     <span
                       aria-hidden="true"

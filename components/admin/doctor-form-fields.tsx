@@ -120,7 +120,7 @@ export function DoctorFormFields({ doctor }: { doctor?: Partial<Doctor> }) {
               type="checkbox"
               name="appointment_eligible"
               defaultChecked={doctor?.appointment_eligible ?? false}
-              className="mt-1 accent-[#c7a46a]"
+              className="mt-1 accent-gold"
             />
             <span>
               Appointment requests accepted
@@ -132,7 +132,7 @@ export function DoctorFormFields({ doctor }: { doctor?: Partial<Doctor> }) {
               type="checkbox"
               name="video_consultation_eligible"
               defaultChecked={doctor?.video_consultation_eligible ?? false}
-              className="mt-1 accent-[#c7a46a]"
+              className="mt-1 accent-gold"
             />
             <span>
               Video consultation requests accepted

@@ -213,7 +213,7 @@ export default async function HomePage() {
               const items = specialties.filter((s) => s.category === category.value)
               return (
                 <StaggerItem key={category.value} className="h-full">
-                  <div className="group flex h-full flex-col border border-border bg-background p-7 transition-[border-color,box-shadow] duration-300 hover:border-gold/60 hover:shadow-[0_22px_46px_-32px_rgba(7,27,51,0.45)]">
+                  <div className="group flex h-full flex-col border border-border bg-background p-7 transition-[border-color,box-shadow] duration-300 hover:border-gold/60 hover:shadow-[0_22px_46px_-32px_rgba(6,52,62,0.45)]">
                     <div className="flex items-baseline justify-between gap-4">
                       <h3 className="text-2xl">{category.label}</h3>
                       <span className="font-serif text-sm text-gold">{items.length}</span>

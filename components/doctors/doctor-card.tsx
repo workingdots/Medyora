@@ -39,7 +39,7 @@ export function DoctorCard({
       }
       whileHover={reduceMotion ? undefined : { y: -6 }}
       transition={TRANSITION.softSpring}
-      className="group flex h-full flex-col border border-border bg-background transition-[border-color,box-shadow] duration-300 hover:border-gold/70 hover:shadow-[0_24px_48px_-28px_rgba(7,27,51,0.5)]"
+      className="group flex h-full flex-col border border-border bg-background transition-[border-color,box-shadow] duration-300 hover:border-gold/70 hover:shadow-[0_24px_48px_-28px_rgba(6,52,62,0.5)]"
     >
       <div className="relative aspect-[4/5] overflow-hidden bg-secondary">
         <DoctorPhoto

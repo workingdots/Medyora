@@ -87,11 +87,11 @@ export default async function AdminHospitalPage({
 
             <div className="mt-6 flex flex-wrap gap-8 border-t border-border pt-6">
               <label className="flex items-center gap-2 text-sm text-foreground">
-                <input type="checkbox" name="partnership_verified" defaultChecked={hospital.partnership_verified} className="accent-[#c7a46a]" />
+                <input type="checkbox" name="partnership_verified" defaultChecked={hospital.partnership_verified} className="accent-gold" />
                 Partnership details verified
               </label>
               <label className="flex items-center gap-2 text-sm text-foreground">
-                <input type="checkbox" name="is_active" defaultChecked={hospital.is_active} className="accent-[#c7a46a]" />
+                <input type="checkbox" name="is_active" defaultChecked={hospital.is_active} className="accent-gold" />
                 Active on the public website
               </label>
             </div>

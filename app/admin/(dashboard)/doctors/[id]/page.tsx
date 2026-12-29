@@ -137,7 +137,7 @@ export default async function AdminEditDoctorPage({
                 </SelectShell>
               </div>
               <label className="flex h-11 items-center gap-2 text-sm text-foreground">
-                <input type="checkbox" name="is_primary" className="accent-[#c7a46a]" />
+                <input type="checkbox" name="is_primary" className="accent-gold" />
                 Primary
               </label>
               <button type="submit" className="inline-flex h-11 items-center bg-primary px-6 text-[11px] font-semibold uppercase tracking-[0.16em] text-primary-foreground transition-colors hover:bg-primary/90">

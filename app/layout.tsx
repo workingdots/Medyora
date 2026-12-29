@@ -1,13 +1,13 @@
 import type { Metadata, Viewport } from 'next'
-import { Manrope, Newsreader } from 'next/font/google'
+import { Cormorant_Garamond, Manrope } from 'next/font/google'
 import { Toaster } from '@/components/ui/sonner'
 import './globals.css'
 
-const display = Newsreader({
+const display = Cormorant_Garamond({
   subsets: ['latin'],
   variable: '--font-display',
   display: 'swap',
-  weight: ['300', '400', '500'],
+  weight: ['400', '500', '600'],
   style: ['normal', 'italic'],
 })
 
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   colorScheme: 'light',
-  themeColor: '#071b33',
+  themeColor: '#06343d',
   width: 'device-width',
   initialScale: 1,
 }

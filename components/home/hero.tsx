@@ -146,7 +146,7 @@ export function HomeHero({ hero }: { hero: SiteContent['hero'] }) {
               whileHover={{ y: -2 }}
               whileTap={{ scale: 0.97 }}
               transition={TRANSITION.fast}
-              className="group inline-flex h-12 items-center justify-center gap-2 bg-gold px-7 text-[12px] font-semibold uppercase tracking-[0.18em] text-primary shadow-[0_18px_36px_-22px_rgba(7,27,51,0.65)] transition-colors hover:bg-gold-soft"
+              className="group inline-flex h-12 items-center justify-center gap-2 bg-gold px-7 text-[12px] font-semibold uppercase tracking-[0.18em] text-primary shadow-[0_18px_36px_-22px_rgba(6,52,62,0.65)] transition-colors hover:bg-gold-soft"
             >
               Explore specialties
               <ArrowRight
@@ -235,7 +235,7 @@ export function HomeHero({ hero }: { hero: SiteContent['hero'] }) {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 1.25, ease: EASE.out }}
           >
-            <div className="border-l-2 border-gold-deep bg-background/85 px-5 py-4 shadow-[0_24px_50px_-32px_rgba(7,27,51,0.55)] backdrop-blur-md">
+            <div className="border-l-2 border-gold-deep bg-background/85 px-5 py-4 shadow-[0_24px_50px_-32px_rgba(6,52,62,0.55)] backdrop-blur-md">
               <p className="font-serif text-lg italic leading-snug text-foreground">
                 One coordinator. Every step of the journey.
               </p>
