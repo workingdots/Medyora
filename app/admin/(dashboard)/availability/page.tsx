@@ -113,7 +113,7 @@ export default async function AdminAvailabilityPage({
                       <input type="hidden" name="id" value={row.id} />
                       <input type="hidden" name="doctor_id" value={doctorId} />
                       <label className="flex items-center gap-2 text-xs text-muted-foreground">
-                        <input type="checkbox" name="confirmed_by_hospital" defaultChecked={row.confirmed_by_hospital} className="accent-[#c7a46a]" />
+                        <input type="checkbox" name="confirmed_by_hospital" defaultChecked={row.confirmed_by_hospital} className="accent-gold" />
                         <StatusPill label={row.confirmed_by_hospital ? 'Confirmed' : 'Pending'} tone={row.confirmed_by_hospital ? 'navy' : 'gold'} />
                       </label>
                       <button type="submit" className="text-[11px] font-semibold uppercase tracking-[0.12em] text-foreground underline-offset-4 hover:text-gold hover:underline">
@@ -178,7 +178,7 @@ export default async function AdminAvailabilityPage({
             <input id="notes" name="notes" className={inputClass} />
           </Field>
           <label className="flex items-center gap-2 text-sm text-foreground sm:col-span-2 lg:mt-7">
-            <input type="checkbox" name="confirmed_by_hospital" className="accent-[#c7a46a]" />
+            <input type="checkbox" name="confirmed_by_hospital" className="accent-gold" />
             Confirmed by hospital
           </label>
           <div className="sm:col-span-2 lg:col-span-4 lg:flex lg:justify-end">

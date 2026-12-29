@@ -1,5 +1,6 @@
 'use client'
 
+import { useEffect, useRef } from 'react'
 import { motion, useReducedMotion } from 'framer-motion'
 import { EASE, TRANSITION } from '@/lib/motion'
 
@@ -19,15 +20,25 @@ export function SubmissionSuccess({
   onReset?: () => void
 }) {
   const reduceMotion = useReducedMotion()
+  const cardRef = useRef<HTMLDivElement>(null)
+  const headingRef = useRef<HTMLHeadingElement>(null)
+
+  // The card replaces a long form, so bring it into view and move focus to the
+  // confirmation heading for keyboard and screen-reader users.
+  useEffect(() => {
+    cardRef.current?.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' })
+    headingRef.current?.focus({ preventScroll: true })
+  }, [reduceMotion])
 
   return (
     <motion.div
+      ref={cardRef}
       role="status"
       aria-live="polite"
       initial={reduceMotion ? false : { opacity: 0, y: 18, scale: 0.985 }}
       animate={{ opacity: 1, y: 0, scale: 1 }}
       transition={{ duration: 0.6, ease: EASE.out }}
-      className="border border-gold/60 bg-secondary p-8 sm:p-10"
+      className="scroll-mt-28 border border-gold/60 bg-secondary p-8 sm:p-10"
     >
       <motion.span
         className="flex size-14 items-center justify-center rounded-full border border-gold/60 bg-background"
@@ -54,7 +65,9 @@ export function SubmissionSuccess({
         </svg>
       </motion.span>
       <motion.h2
-        className="mt-5 text-3xl leading-tight"
+        ref={headingRef}
+        tabIndex={-1}
+        className="mt-5 text-3xl leading-tight outline-none"
         initial={reduceMotion ? false : { opacity: 0, y: 12 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.55, delay: 0.2, ease: EASE.out }}

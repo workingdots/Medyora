@@ -130,7 +130,7 @@ export default async function PatientAssistancePage() {
         <div className="section-shell space-y-10">
           {PHASES.map((phase, index) => (
             <Reveal key={phase.key} delay={index * 0.05}>
-              <div className="grid gap-8 border border-border bg-background p-8 transition-[border-color,box-shadow] duration-300 hover:border-gold/50 hover:shadow-[0_22px_46px_-34px_rgba(7,27,51,0.45)] lg:grid-cols-[0.8fr_1.2fr] lg:gap-12 lg:p-12">
+              <div className="grid gap-8 border border-border bg-background p-8 transition-[border-color,box-shadow] duration-300 hover:border-gold/50 hover:shadow-[0_22px_46px_-34px_rgba(6,52,62,0.45)] lg:grid-cols-[0.8fr_1.2fr] lg:gap-12 lg:p-12">
                 <div>
                   <span className="font-serif text-sm tracking-[0.2em] text-gold">
                     {String(index + 1).padStart(2, '0')}
@@ -181,7 +181,7 @@ export default async function PatientAssistancePage() {
               <StaggerItem key={link.href} className="h-full">
                 <Link
                   href={link.href}
-                  className="group flex h-full flex-col border border-border p-7 transition-[border-color,box-shadow,transform] duration-300 hover:-translate-y-1 hover:border-gold hover:shadow-[0_22px_46px_-32px_rgba(7,27,51,0.45)]"
+                  className="group flex h-full flex-col border border-border p-7 transition-[border-color,box-shadow,transform] duration-300 hover:-translate-y-1 hover:border-gold hover:shadow-[0_22px_46px_-32px_rgba(6,52,62,0.45)]"
                 >
                   <h3 className="text-xl leading-snug">{link.title}</h3>
                   <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{link.body}</p>

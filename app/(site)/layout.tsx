@@ -1,3 +1,4 @@
+import { BrandIntro } from '@/components/home/brand-intro'
 import { MotionProvider } from '@/components/motion/motion-provider'
 import { PageTransition } from '@/components/motion/page-transition'
 import { SiteHeader } from '@/components/site/site-header'
@@ -15,6 +16,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
         <PageTransition>{children}</PageTransition>
         <SiteFooter content={content} />
         <WhatsappFloat number={content.contact.whatsapp} />
+        <BrandIntro />
       </div>
     </MotionProvider>
   )

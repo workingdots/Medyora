@@ -40,7 +40,7 @@ export function SpecialtyFormFields({ specialty }: { specialty?: Partial<Special
         </Field>
       </div>
       <label className="flex items-center gap-3 text-sm text-foreground">
-        <input type="checkbox" name="is_active" defaultChecked={specialty?.is_active ?? true} className="accent-[#c7a46a]" />
+        <input type="checkbox" name="is_active" defaultChecked={specialty?.is_active ?? true} className="accent-gold" />
         Active — visible in the public specialty directory
       </label>
     </div>

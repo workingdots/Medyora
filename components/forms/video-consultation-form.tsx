@@ -306,7 +306,7 @@ export function VideoConsultationForm({
                     className={cn(
                       'flex cursor-pointer gap-3 border p-4 transition-[border-color,background-color,box-shadow] duration-300',
                       values.phase === option.value
-                        ? 'border-gold bg-secondary shadow-[0_14px_34px_-26px_rgba(7,27,51,0.5)]'
+                        ? 'border-gold bg-secondary shadow-[0_14px_34px_-26px_rgba(6,52,62,0.5)]'
                         : 'border-border hover:border-gold/60',
                     )}
                   >
@@ -316,7 +316,7 @@ export function VideoConsultationForm({
                       value={option.value}
                       checked={values.phase === option.value}
                       onChange={() => setValue('phase', option.value)}
-                      className="mt-1 accent-[#c7a46a]"
+                      className="mt-1 accent-gold"
                     />
                     <span>
                       <span className="block text-sm font-medium text-foreground">{option.title}</span>
@@ -565,7 +565,7 @@ export function VideoConsultationForm({
                   checked={values.consent}
                   onChange={(event) => setValue('consent', event.target.checked)}
                   aria-invalid={Boolean(errors.consent_privacy)}
-                  className="mt-1 accent-[#c7a46a]"
+                  className="mt-1 accent-gold"
                 />
                 <span>
                   I consent to MEDYORA processing my details to coordinate this consultation, as described

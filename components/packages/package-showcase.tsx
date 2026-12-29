@@ -53,8 +53,8 @@ export function PackageShowcase({ packages }: { packages: ServicePackage[] }) {
                   : 'border-border bg-background',
                 selected &&
                   (featured
-                    ? 'shadow-[0_26px_60px_-30px_rgba(199,164,106,0.7)]'
-                    : 'border-gold bg-secondary shadow-[0_24px_50px_-30px_rgba(7,27,51,0.5)]'),
+                    ? 'shadow-[0_26px_60px_-30px_rgba(200,150,46,0.6)]'
+                    : 'border-gold bg-secondary shadow-[0_24px_50px_-30px_rgba(6,52,62,0.5)]'),
               )}
             >
               <div className="flex items-center justify-between gap-3">

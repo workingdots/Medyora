@@ -41,6 +41,10 @@
   --color-mist: var(--mist);
   --color-gold: var(--gold);
   --color-gold-soft: var(--gold-soft);
+  --color-gold-deep: var(--gold-deep);
+  --color-sky-soft: var(--sky-soft);
+  --color-sky: var(--sky);
+  --color-sky-deep: var(--sky-deep);
   --color-ink-soft: var(--ink-soft);
   --font-sans: var(--font-body);
   --font-serif: var(--font-display);
@@ -55,45 +59,53 @@
 
 :root {
   color-scheme: light;
-  --navy: #071b33;
-  --mist: #f3f6f9;
-  --gold: #c7a46a;
-  --gold-soft: #eadfc9;
-  --ink-soft: #4b5f73;
+  /* Palette sampled from the MEDYORA emblem: deep petrol teal and amber gold */
+  --navy: #06343d;
+  --mist: #dff1ef;
+  --gold: #c8962e;
+  --gold-soft: #f0dca9;
+  /* Deep bronze keeps the gold accent readable on pale aqua surfaces */
+  --gold-deep: #75510f;
+  --ink-soft: #3d6069;
 
-  --background: #ffffff;
-  --foreground: #071b33;
+  /* Aqua wash: intro backdrop and the light-teal site surfaces */
+  --sky-soft: #f7fcfc;
+  --sky: #dcf0ee;
+  --sky-deep: #b3dbd8;
+
+  --background: #f1f8f7;
+  --foreground: #042a31;
   --card: #ffffff;
-  --card-foreground: #071b33;
+  --card-foreground: #042a31;
   --popover: #ffffff;
-  --popover-foreground: #071b33;
-  --primary: #071b33;
+  --popover-foreground: #042a31;
+  --primary: #06343d;
   --primary-foreground: #ffffff;
-  --secondary: #f3f6f9;
-  --secondary-foreground: #071b33;
-  --muted: #f3f6f9;
-  --muted-foreground: #4b5f73;
-  --accent: #c7a46a;
-  --accent-foreground: #071b33;
+  --secondary: #d8edeb;
+  --secondary-foreground: #042a31;
+  --muted: #e2f2f0;
+  --muted-foreground: #3d6069;
+  --accent: #c8962e;
+  --accent-foreground: #06343d;
   --destructive: #b42318;
   --destructive-foreground: #ffffff;
-  --border: #dce4ec;
-  --input: #c9d4df;
-  --ring: #c7a46a;
-  --chart-1: #071b33;
-  --chart-2: #c7a46a;
-  --chart-3: #4b5f73;
-  --chart-4: #9fb0c0;
-  --chart-5: #eadfc9;
+  --border: #c5e0dd;
+  --input: #a7cfcb;
+  --ring: #c8962e;
+  --chart-1: #06343d;
+  --chart-2: #c8962e;
+  --chart-3: #3d6069;
+  --chart-4: #8fb9b6;
+  --chart-5: #f0dca9;
   --radius: 0.375rem;
-  --sidebar: #071b33;
+  --sidebar: #052c34;
   --sidebar-foreground: #ffffff;
-  --sidebar-primary: #c7a46a;
-  --sidebar-primary-foreground: #071b33;
+  --sidebar-primary: #c8962e;
+  --sidebar-primary-foreground: #052c34;
   --sidebar-accent: rgba(255, 255, 255, 0.08);
   --sidebar-accent-foreground: #ffffff;
   --sidebar-border: rgba(255, 255, 255, 0.12);
-  --sidebar-ring: #c7a46a;
+  --sidebar-ring: #c8962e;
 }
 
 @layer base {
@@ -116,8 +128,8 @@
     letter-spacing: -0.015em;
   }
   ::selection {
-    background: #c7a46a;
-    color: #071b33;
+    background: #c8962e;
+    color: #052c34;
   }
 }
 
@@ -155,6 +167,27 @@
 }
 
 @layer utilities {
+  /* Animated sky wash behind the homepage intro */
+  .hero-sky {
+    background-color: var(--sky);
+  }
+  .hero-sky-layer {
+    position: absolute;
+    inset: -12%;
+    pointer-events: none;
+    background-image: linear-gradient(
+      150deg,
+      var(--sky-soft) 0%,
+      var(--sky) 46%,
+      var(--sky-deep) 100%
+    );
+    animation: sky-drift 26s ease-in-out infinite alternate;
+    will-change: transform;
+  }
+  /* Curtain wipe that reveals the intro photograph on load */
+  .hero-image-reveal {
+    animation: hero-image-reveal 1.35s cubic-bezier(0.33, 1, 0.68, 1) both;
+  }
   /* Very slow cinematic drift for the homepage hero photograph */
   .hero-drift {
     animation: hero-drift 26s ease-in-out infinite alternate;
@@ -170,6 +203,25 @@
     background-size: 220% 100%;
     animation: skeleton-shimmer 1.6s ease-in-out infinite;
   }
+  /* Light sweep gliding across the brand intro logo, masked to the artwork */
+  .intro-shine {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image: linear-gradient(
+      105deg,
+      transparent 42%,
+      rgba(255, 246, 214, 0.95) 50%,
+      transparent 58%
+    );
+    background-size: 260% 100%;
+    background-repeat: no-repeat;
+    -webkit-mask-size: 100% 100%;
+    mask-size: 100% 100%;
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    animation: intro-shine 1s cubic-bezier(0.33, 1, 0.68, 1) 1.05s both;
+  }
 }
 
 @keyframes hero-drift {
@@ -181,12 +233,39 @@
   }
 }
 
+@keyframes sky-drift {
+  from {
+    transform: translate3d(-1.6%, -1%, 0) scale(1.02);
+  }
+  to {
+    transform: translate3d(1.6%, 1%, 0) scale(1.06);
+  }
+}
+
+@keyframes hero-image-reveal {
+  from {
+    clip-path: inset(0 0 0 100%);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
 @keyframes skeleton-shimmer {
   from {
     background-position: 160% 0;
   }
   to {
     background-position: -60% 0;
+  }
+}
+
+@keyframes intro-shine {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: 0% 0;
   }
 }
 
@@ -207,7 +286,21 @@
     animation: none;
     transform: none;
   }
+  .hero-sky-layer {
+    animation: none;
+    transform: none;
+  }
+  .hero-image-reveal {
+    animation: none;
+    clip-path: none;
+  }
   .skeleton-shimmer {
+    animation: none;
+  }
+  .intro-splash {
+    display: none;
+  }
+  .intro-shine {
     animation: none;
   }
 }

@@ -156,7 +156,7 @@ export function EnquiryForm({
         <div className="grid gap-2.5 sm:grid-cols-2">
           {TRAVEL_ASSISTANCE_OPTIONS.map((option) => (
             <label key={option} className="flex items-start gap-2.5 text-sm leading-relaxed text-foreground">
-              <input type="checkbox" name="travel_assistance" value={option} className="mt-1 accent-[#c7a46a]" />
+              <input type="checkbox" name="travel_assistance" value={option} className="mt-1 accent-gold" />
               {option}
             </label>
           ))}
@@ -185,7 +185,7 @@ export function EnquiryForm({
                 value={option.value}
                 checked={contactMethod === option.value}
                 onChange={() => setContactMethod(option.value as 'whatsapp' | 'email' | 'phone')}
-                className="accent-[#c7a46a]"
+                className="accent-gold"
               />
               {option.label}
             </label>
@@ -195,7 +195,7 @@ export function EnquiryForm({
 
       <div>
         <label className="flex items-start gap-3 text-sm leading-relaxed text-muted-foreground">
-          <input type="checkbox" name="consent_privacy" required className="mt-1 accent-[#c7a46a]" />
+          <input type="checkbox" name="consent_privacy" required className="mt-1 accent-gold" />
           <span>
             I consent to MEDYORA storing and processing my details to respond to this enquiry, as
             described in the{' '}

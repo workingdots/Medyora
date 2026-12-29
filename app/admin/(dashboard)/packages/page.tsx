@@ -38,7 +38,7 @@ export default async function AdminPackagesPage({
                 <p className="text-xs text-muted-foreground">/{pkg.slug}</p>
               </div>
               <label className="flex items-center gap-2 text-sm text-foreground">
-                <input type="checkbox" name="is_active" defaultChecked={pkg.is_active} className="accent-[#c7a46a]" />
+                <input type="checkbox" name="is_active" defaultChecked={pkg.is_active} className="accent-gold" />
                 Active
               </label>
             </header>
@@ -87,7 +87,7 @@ export default async function AdminPackagesPage({
                   <input id={`addon-order-${addon.id}`} name="sort_order" type="number" defaultValue={addon.sort_order} className={inputClass} />
                 </Field>
                 <label className="flex h-11 items-center gap-2 text-sm text-foreground">
-                  <input type="checkbox" name="is_active" defaultChecked={addon.is_active} className="accent-[#c7a46a]" />
+                  <input type="checkbox" name="is_active" defaultChecked={addon.is_active} className="accent-gold" />
                   Active
                 </label>
               </div>
